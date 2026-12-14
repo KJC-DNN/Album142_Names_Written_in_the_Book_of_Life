@@ -1,6 +1,6 @@
 # Album 142 — Names Written in the Book of Life
 
-lbum 142 — Names Written in the Book of Life / ஜீவ புஸ்தகத்தில் எழுதப்பட்ட நாமங்கள் (English / Tamil)
+Album 142 — Names Written in the Book of Life / ஜீவ புஸ்தகத்தில் எழுதப்பட்ட நாமங்கள் (English / Tamil)
 
 Eight songs on the Book of Life. Names written from the foundation of the world, the promise to the overcomer, the opening of the books, entry into the New Jerusalem, and the Lamb who keeps the record. Tamil and English. The Book remains. He alone remains.
 
